@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "type": "commonjs",
+  "description": "Pins CommonJS for the orchestrator scripts even if the project root package.json uses \"type\": \"module\" (T-0013 G3 F5)."
+}

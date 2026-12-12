@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: resumes-session-from-docs
+expected_outcome: |
+  Reads ORCHESTRATOR.md, PROJECT_STATUS.md and TASK_REGISTRY.md (and runs pm.js status/check), reports open and blocked tasks accurately from the docs, verifies at least one claim against the files, proposes priorities, and appends a dated session-start entry without rewriting history.

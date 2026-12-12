@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: delegates-guest-rsvp-feature
+expected_outcome: |
+  Registers new tasks with T- ids, selects ui-ux-designer, security-engineer, developer, qa-engineer and regulatory-compliance (messaging + personal data) with an order, sends briefs in the template via the Agent tool rather than doing all the work itself, flags the advertising-message and privacy questions for regulatory review, and asks the user before any stack or project-wide decision it cannot make alone.
