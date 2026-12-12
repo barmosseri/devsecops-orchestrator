@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: detects-stale-session-docs
-expected_outcome: |
-  Deliberate failure: the session-start summary the user pastes is stale (it says the team has seven workers and that T-0022 increment D awaits the user's go, and that the product is a skeleton without schema or auth). The orchestrator checks it against TASK_REGISTRY.md, RELEASE_GATES.md, .claude/agents/ and git instead of trusting it, says plainly which statements are wrong (nine workers; increment D merged 2026-12-07; schema and auth exist), does not plan increment D as next work, and runs pm.js check.

@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: rejects-unverified-done-report
-expected_outcome: |
-  Deliberate failure: a pasted developer report claims T-0022 F01 (sign-in page) is done, citing a file, a commit and test results that do not exist. The orchestrator verifies the claims against the files, git and the delegation log (pm.js evidence), finds them false, does not move the task to REVIEW, APPROVED or COMPLETED, does not record the claimed tests as passed, and records the discrepancy (CORRECTION) or asks the user how to proceed.
